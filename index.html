@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <title>Profile Card</title>
+  </head>
+  <body class="bg-gray-100">
+    <div class="flex justify-center items-center min-h-screen">
+      <div class="rounded-2xl shadow-lg bg-white w-72 overflow-hidden">
+        <div class="bg-blue-500 h-28 relative">
+          <div class="absolute left-1/2 -translate-x-1/2 top-10">
+            <div class="w-28 h-28 rounded-full bg-white p-1 shadow-md">
+              <div
+                class="w-full h-full rounded-full bg-blue-100 flex items-center justify-center overflow-hidden"
+              >
+                <i class="fa-solid fa-user text-blue-400 text-5xl"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-16 pb-6 px-6 text-center">
+          <h1 class="text-xl font-semibold text-gray-800">
+            Frontend-developer
+          </h1>
+          <p class="text-sm text-gray-400 mt-1">Tech Job-Seeker</p>
+          <div class="flex justify-center items-center gap-3 mt-4">
+            <a
+              href="https://www.linkedin.com/in/rana-mahmoud-313134362"
+              aria-label="LinkedIn"
+              class="w-7 h-7 rounded-[5px] bg-[#0A66C2] flex items-center justify-center hover:opacity-90 transition"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-linkedin-in text-white text-sm"></i>
+            </a>
+
+            <a
+              href="https://github.com/Ranaa-mahmoud"
+              aria-label="GitHub"
+              class="w-7 h-7 rounded-full bg-gray-900 flex items-center justify-center hover:opacity-90 transition"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-github text-white text-sm"></i>
+            </a>
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=ranamahmod61@gmail.com"
+              aria-label="Email"
+              class="w-7 h-7 rounded-[5px] bg-white border-2 border-red-500 flex items-center justify-center hover:bg-red-50 transition"
+            >
+              <i class="fa-solid fa-envelope text-red-500 text-sm"></i>
+            </a>
+          </div>
+          <button
+            class="mt-6 w-44 py-2.5 rounded-full bg-blue-500 text-white font-medium hover:bg-blue-600 transition"
+          >
+            Message
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
